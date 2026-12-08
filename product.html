@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Web development projects by Vijay Rahgav.">
+  <title>Projects | My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Vijay Rahgav</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><button id="theme-toggle" type="button">Dark Mode</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="projects-grid">
+      <article class="card">
+        <h2>To-Do List App</h2>
+        <p>Client-side task manager with CRUD operations, filtering, and localStorage persistence.</p>
+      </article>
+      <article class="card">
+        <h2>Weather Dashboard</h2>
+        <p>Real-time weather application powered by asynchronous JavaScript and REST APIs.</p>
+      </article>
+      <article class="card">
+        <h2>E-Commerce Catalog</h2>
+        <p>Modular storefront featuring ES modules, hash routing, and dynamic cart state.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Vijay Rahgav. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('theme-toggle');
+    btn.addEventListener('click', () => {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      document.documentElement.setAttribute('data-theme', isDark ? 'light' : 'dark');
+      btn.textContent = isDark ? 'Dark Mode' : 'Light Mode';
+    });
+  </script>
+</body>
+</html>
